@@ -1,0 +1,17 @@
+{
+ "nome": "set_praia",
+ "triangulos": 704,
+ "altura": 8.132,
+ "largura": 49.56,
+ "profundidade": 8.0,
+ "pivos": [
+  "set_praia",
+  "coqueiro",
+  "jangada_barco",
+  "barco_encalhado",
+  "cabana",
+  "rede_praia",
+  "arrecife",
+  "rocha"
+ ]
+}

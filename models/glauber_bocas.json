@@ -1,0 +1,19 @@
+{
+ "nome": "glauber_bocas",
+ "triangulos": 568,
+ "altura": 3.2,
+ "largura": 3.632,
+ "profundidade": 4.085,
+ "pivos": [
+  "glauber_bocas",
+  "massa",
+  "boca1",
+  "boca2",
+  "boca3",
+  "boca4",
+  "boca5",
+  "boca6",
+  "boca7",
+  "boca8"
+ ]
+}

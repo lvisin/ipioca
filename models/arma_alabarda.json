@@ -1,0 +1,10 @@
+{
+ "nome": "arma_alabarda",
+ "triangulos": 46,
+ "altura": 2.65,
+ "largura": 0.59,
+ "profundidade": 0.1,
+ "pivos": [
+  "arma_alabarda"
+ ]
+}

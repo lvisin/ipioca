@@ -1,0 +1,18 @@
+{
+ "nome": "set_vila",
+ "triangulos": 722,
+ "altura": 4.9,
+ "largura": 59.65,
+ "profundidade": 6.0,
+ "pivos": [
+  "set_vila",
+  "casa",
+  "rede",
+  "fogueira",
+  "carroca",
+  "palheiro",
+  "barco",
+  "roca",
+  "poste"
+ ]
+}

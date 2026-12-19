@@ -1,0 +1,10 @@
+{
+ "nome": "arma_remo",
+ "triangulos": 44,
+ "altura": 1.81,
+ "largura": 0.24,
+ "profundidade": 0.07,
+ "pivos": [
+  "arma_remo"
+ ]
+}

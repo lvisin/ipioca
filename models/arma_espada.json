@@ -1,0 +1,10 @@
+{
+ "nome": "arma_espada",
+ "triangulos": 46,
+ "altura": 1.06,
+ "largura": 0.22,
+ "profundidade": 0.08,
+ "pivos": [
+  "arma_espada"
+ ]
+}

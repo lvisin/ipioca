@@ -1,0 +1,21 @@
+{
+ "nome": "caranguejo",
+ "triangulos": 328,
+ "altura": 1.288,
+ "largura": 2.553,
+ "profundidade": 2.162,
+ "pivos": [
+  "caranguejo",
+  "corpo",
+  "pinca_e",
+  "garra_e",
+  "pinca_d",
+  "garra_d",
+  "pata1",
+  "pata2",
+  "pata3",
+  "pata4",
+  "pata5",
+  "pata6"
+ ]
+}

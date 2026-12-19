@@ -1,0 +1,11 @@
+{
+ "nome": "farol",
+ "triangulos": 464,
+ "altura": 35.4,
+ "largura": 11.673,
+ "profundidade": 5.2,
+ "pivos": [
+  "farol",
+  "lanterna"
+ ]
+}

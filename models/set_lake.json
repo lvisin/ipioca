@@ -1,0 +1,17 @@
+{
+ "nome": "set_lake",
+ "triangulos": 462,
+ "altura": 25.0,
+ "largura": 49.812,
+ "profundidade": 6.8,
+ "pivos": [
+  "set_lake",
+  "arvore_morta",
+  "retrato",
+  "lampiao",
+  "estatua",
+  "castelo_torre",
+  "coluna",
+  "sebe"
+ ]
+}

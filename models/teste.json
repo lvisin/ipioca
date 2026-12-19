@@ -1,0 +1,23 @@
+{
+ "nome": "teste",
+ "triangulos": 244,
+ "altura": 1.85,
+ "largura": 0.66,
+ "profundidade": 0.3,
+ "pivos": [
+  "teste",
+  "quadril",
+  "tronco",
+  "cabeca",
+  "ombro_e",
+  "antebraco_e",
+  "mao_e",
+  "coxa_e",
+  "canela_e",
+  "ombro_d",
+  "antebraco_d",
+  "mao_d",
+  "coxa_d",
+  "canela_d"
+ ]
+}

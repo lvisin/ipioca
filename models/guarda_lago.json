@@ -1,0 +1,23 @@
+{
+ "nome": "guarda_lago",
+ "triangulos": 306,
+ "altura": 2.413,
+ "largura": 0.93,
+ "profundidade": 0.68,
+ "pivos": [
+  "guarda_lago",
+  "quadril",
+  "tronco",
+  "cabeca",
+  "ombro_e",
+  "antebraco_e",
+  "mao_e",
+  "coxa_e",
+  "canela_e",
+  "ombro_d",
+  "antebraco_d",
+  "mao_d",
+  "coxa_d",
+  "canela_d"
+ ]
+}

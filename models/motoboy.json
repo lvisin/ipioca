@@ -1,0 +1,24 @@
+{
+ "nome": "motoboy",
+ "triangulos": 1126,
+ "altura": 1.98,
+ "largura": 0.678,
+ "profundidade": 0.759,
+ "pivos": [
+  "motoboy",
+  "quadril",
+  "tronco",
+  "faixa",
+  "cabeca",
+  "ombro_e",
+  "antebraco_e",
+  "mao_e",
+  "coxa_e",
+  "canela_e",
+  "ombro_d",
+  "antebraco_d",
+  "mao_d",
+  "coxa_d",
+  "canela_d"
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "nome": "arma_lanca",
+ "triangulos": 34,
+ "altura": 2.425,
+ "largura": 0.14,
+ "profundidade": 0.14,
+ "pivos": [
+  "arma_lanca"
+ ]
+}

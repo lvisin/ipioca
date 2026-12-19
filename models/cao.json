@@ -1,0 +1,17 @@
+{
+ "nome": "cao",
+ "triangulos": 180,
+ "altura": 0.996,
+ "largura": 0.32,
+ "profundidade": 1.582,
+ "pivos": [
+  "cao",
+  "corpo",
+  "cabeca",
+  "pata_fe",
+  "pata_fd",
+  "pata_te",
+  "pata_td",
+  "rabo"
+ ]
+}

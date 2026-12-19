@@ -1,0 +1,10 @@
+{
+ "nome": "arma_corrente",
+ "triangulos": 152,
+ "altura": 1.645,
+ "largura": 0.09,
+ "profundidade": 0.09,
+ "pivos": [
+  "arma_corrente"
+ ]
+}

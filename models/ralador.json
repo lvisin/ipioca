@@ -1,0 +1,24 @@
+{
+ "nome": "ralador",
+ "triangulos": 1182,
+ "altura": 1.83,
+ "largura": 1.049,
+ "profundidade": 0.471,
+ "pivos": [
+  "ralador",
+  "quadril",
+  "tronco",
+  "faixa",
+  "cabeca",
+  "ombro_e",
+  "antebraco_e",
+  "mao_e",
+  "coxa_e",
+  "canela_e",
+  "ombro_d",
+  "antebraco_d",
+  "mao_d",
+  "coxa_d",
+  "canela_d"
+ ]
+}

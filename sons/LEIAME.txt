@@ -1,0 +1,10 @@
+Sons reais do Ipioca
+
+Coloque aqui arquivos .ogg, .mp3 ou .wav com o MESMO nome de um efeito do jogo
+(veja os nomes em src/core/audio.ts, função tocar) e liste-os em sons.json:
+
+  { "arquivos": ["acerto_metal.ogg", "acerto_metal_2.ogg", "passo_areia.ogg"] }
+
+Arquivos com _2, _3... no fim viram variações do mesmo efeito (o jogo sorteia).
+Quando há arquivo, ele toca no lugar do som gerado por código. Use só sons
+livres de direitos autorais e guarde a licença junto.

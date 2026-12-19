@@ -1,0 +1,23 @@
+{
+ "nome": "cavaleiro",
+ "triangulos": 328,
+ "altura": 2.207,
+ "largura": 0.834,
+ "profundidade": 0.42,
+ "pivos": [
+  "cavaleiro",
+  "quadril",
+  "tronco",
+  "cabeca",
+  "ombro_e",
+  "antebraco_e",
+  "mao_e",
+  "coxa_e",
+  "canela_e",
+  "ombro_d",
+  "antebraco_d",
+  "mao_d",
+  "coxa_d",
+  "canela_d"
+ ]
+}

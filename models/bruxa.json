@@ -1,0 +1,23 @@
+{
+ "nome": "bruxa",
+ "triangulos": 412,
+ "altura": 1.82,
+ "largura": 0.663,
+ "profundidade": 0.646,
+ "pivos": [
+  "bruxa",
+  "quadril",
+  "tronco",
+  "cabeca",
+  "ombro_e",
+  "antebraco_e",
+  "mao_e",
+  "coxa_e",
+  "canela_e",
+  "ombro_d",
+  "antebraco_d",
+  "mao_d",
+  "coxa_d",
+  "canela_d"
+ ]
+}

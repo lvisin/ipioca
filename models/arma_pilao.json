@@ -1,0 +1,10 @@
+{
+ "nome": "arma_pilao",
+ "triangulos": 88,
+ "altura": 1.46,
+ "largura": 0.331,
+ "profundidade": 0.323,
+ "pivos": [
+  "arma_pilao"
+ ]
+}

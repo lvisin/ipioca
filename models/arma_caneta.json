@@ -1,0 +1,10 @@
+{
+ "nome": "arma_caneta",
+ "triangulos": 62,
+ "altura": 0.59,
+ "largura": 0.062,
+ "profundidade": 0.086,
+ "pivos": [
+  "arma_caneta"
+ ]
+}

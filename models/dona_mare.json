@@ -1,0 +1,23 @@
+{
+ "nome": "dona_mare",
+ "triangulos": 332,
+ "altura": 1.792,
+ "largura": 0.627,
+ "profundidade": 0.56,
+ "pivos": [
+  "dona_mare",
+  "quadril",
+  "tronco",
+  "cabeca",
+  "ombro_e",
+  "antebraco_e",
+  "mao_e",
+  "coxa_e",
+  "canela_e",
+  "ombro_d",
+  "antebraco_d",
+  "mao_d",
+  "coxa_d",
+  "canela_d"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "nome": "guaiamum",
+ "triangulos": 652,
+ "altura": 6.509,
+ "largura": 9.324,
+ "profundidade": 8.137,
+ "pivos": [
+  "guaiamum",
+  "corpo",
+  "pinca_e",
+  "garra_e",
+  "pinca_d",
+  "garra_d",
+  "pata1",
+  "pata2",
+  "pata3",
+  "pata4",
+  "pata5",
+  "pata6"
+ ]
+}
