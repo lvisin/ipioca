@@ -1,0 +1,24 @@
+{
+ "nome": "rato_obeso",
+ "triangulos": 2776,
+ "altura": 4.987,
+ "largura": 2.3,
+ "profundidade": 5.67,
+ "pivos": [
+  "rato_obeso",
+  "quadril",
+  "tronco",
+  "cabeca",
+  "ombro_e",
+  "antebraco_e",
+  "mao_e",
+  "coxa_e",
+  "canela_e",
+  "ombro_d",
+  "antebraco_d",
+  "mao_d",
+  "coxa_d",
+  "canela_d",
+  "rabo"
+ ]
+}

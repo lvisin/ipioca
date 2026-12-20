@@ -1,0 +1,22 @@
+{
+ "nome": "set_porto",
+ "triangulos": 2872,
+ "altura": 6.267,
+ "largura": 91.032,
+ "profundidade": 5.0,
+ "pivos": [
+  "set_porto",
+  "barraca",
+  "caixote",
+  "barril",
+  "sacos",
+  "monte_sal",
+  "estante",
+  "guindaste",
+  "queijo",
+  "bueiro",
+  "cano",
+  "trono",
+  "moinho"
+ ]
+}

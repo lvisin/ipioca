@@ -1,0 +1,24 @@
+{
+ "nome": "rato_soldado",
+ "triangulos": 1130,
+ "altura": 1.752,
+ "largura": 0.627,
+ "profundidade": 1.19,
+ "pivos": [
+  "rato_soldado",
+  "quadril",
+  "tronco",
+  "cabeca",
+  "ombro_e",
+  "antebraco_e",
+  "mao_e",
+  "coxa_e",
+  "canela_e",
+  "ombro_d",
+  "antebraco_d",
+  "mao_d",
+  "coxa_d",
+  "canela_d",
+  "rabo"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "nome": "rato",
+ "triangulos": 590,
+ "altura": 0.524,
+ "largura": 0.322,
+ "profundidade": 1.556,
+ "pivos": [
+  "rato",
+  "corpo",
+  "cabeca",
+  "pata_fe",
+  "pata_fd",
+  "pata_te",
+  "pata_td",
+  "rabo"
+ ]
+}
