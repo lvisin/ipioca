@@ -1,9 +1,9 @@
 {
  "nome": "arma_arco",
- "triangulos": 96,
- "altura": 1.165,
+ "triangulos": 320,
+ "altura": 1.156,
  "largura": 0.03,
- "profundidade": 0.409,
+ "profundidade": 0.404,
  "pivos": [
   "arma_arco"
  ]

@@ -1,8 +1,8 @@
 {
  "nome": "arma_arpao",
- "triangulos": 70,
+ "triangulos": 134,
  "altura": 2.31,
- "largura": 0.154,
+ "largura": 0.147,
  "profundidade": 0.12,
  "pivos": [
   "arma_arpao"
