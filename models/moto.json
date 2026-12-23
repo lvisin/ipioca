@@ -1,0 +1,12 @@
+{
+ "nome": "moto",
+ "triangulos": 916,
+ "altura": 1.209,
+ "largura": 0.8,
+ "profundidade": 2.0,
+ "pivos": [
+  "moto",
+  "roda_f",
+  "roda_t"
+ ]
+}
