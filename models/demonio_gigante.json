@@ -1,0 +1,23 @@
+{
+ "nome": "demonio_gigante",
+ "triangulos": 2110,
+ "altura": 3.673,
+ "largura": 2.935,
+ "profundidade": 3.057,
+ "pivos": [
+  "demonio_gigante",
+  "quadril",
+  "tronco",
+  "cabeca",
+  "ombro_e",
+  "antebraco_e",
+  "mao_e",
+  "coxa_e",
+  "canela_e",
+  "ombro_d",
+  "antebraco_d",
+  "mao_d",
+  "coxa_d",
+  "canela_d"
+ ]
+}

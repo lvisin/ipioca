@@ -1,0 +1,12 @@
+{
+ "nome": "mao_inferno",
+ "triangulos": 812,
+ "altura": 1.045,
+ "largura": 1.2,
+ "profundidade": 2.281,
+ "pivos": [
+  "mao_inferno",
+  "braco",
+  "punho"
+ ]
+}
