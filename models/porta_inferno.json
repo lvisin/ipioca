@@ -1,0 +1,11 @@
+{
+ "nome": "porta_inferno",
+ "triangulos": 428,
+ "altura": 2.81,
+ "largura": 1.6,
+ "profundidade": 0.4,
+ "pivos": [
+  "porta_inferno",
+  "folha"
+ ]
+}
