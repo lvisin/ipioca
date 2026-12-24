@@ -1,0 +1,10 @@
+{
+ "nome": "pizza_fatia",
+ "triangulos": 80,
+ "altura": 0.056,
+ "largura": 0.343,
+ "profundidade": 0.42,
+ "pivos": [
+  "pizza_fatia"
+ ]
+}
