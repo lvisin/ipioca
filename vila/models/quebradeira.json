@@ -1,0 +1,24 @@
+{
+ "nome": "quebradeira",
+ "triangulos": 2310,
+ "altura": 1.975,
+ "largura": 0.865,
+ "profundidade": 0.713,
+ "pivos": [
+  "quebradeira",
+  "quadril",
+  "tronco",
+  "faixa",
+  "cabeca",
+  "ombro_e",
+  "antebraco_e",
+  "mao_e",
+  "coxa_e",
+  "canela_e",
+  "ombro_d",
+  "antebraco_d",
+  "mao_d",
+  "coxa_d",
+  "canela_d"
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "nome": "arma_vassoura",
+ "triangulos": 1788,
+ "altura": 1.876,
+ "largura": 0.468,
+ "profundidade": 0.449,
+ "pivos": [
+  "arma_vassoura"
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "nome": "arma_arco",
+ "triangulos": 320,
+ "altura": 1.156,
+ "largura": 0.03,
+ "profundidade": 0.404,
+ "pivos": [
+  "arma_arco"
+ ]
+}

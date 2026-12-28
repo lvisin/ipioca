@@ -1,0 +1,10 @@
+{
+ "nome": "encomenda",
+ "triangulos": 128,
+ "altura": 0.763,
+ "largura": 0.47,
+ "profundidade": 0.41,
+ "pivos": [
+  "encomenda"
+ ]
+}
