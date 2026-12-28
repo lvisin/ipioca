@@ -1,9 +1,9 @@
 {
  "nome": "arma_remo",
- "triangulos": 108,
+ "triangulos": 1276,
  "altura": 1.81,
  "largura": 0.24,
- "profundidade": 0.07,
+ "profundidade": 0.083,
  "pivos": [
   "arma_remo"
  ]

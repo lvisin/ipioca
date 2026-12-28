@@ -1,9 +1,9 @@
 {
  "nome": "arma_pizza",
- "triangulos": 700,
- "altura": 0.855,
+ "triangulos": 5648,
+ "altura": 1.005,
  "largura": 0.7,
- "profundidade": 0.673,
+ "profundidade": 0.674,
  "pivos": [
   "arma_pizza",
   "f0",

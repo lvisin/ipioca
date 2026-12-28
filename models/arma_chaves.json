@@ -1,9 +1,9 @@
 {
  "nome": "arma_chaves",
- "triangulos": 752,
- "altura": 1.44,
- "largura": 0.94,
- "profundidade": 0.08,
+ "triangulos": 3054,
+ "altura": 1.45,
+ "largura": 0.936,
+ "profundidade": 0.13,
  "pivos": [
   "arma_chaves"
  ]

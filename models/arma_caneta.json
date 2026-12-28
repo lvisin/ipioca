@@ -1,9 +1,9 @@
 {
  "nome": "arma_caneta",
- "triangulos": 62,
- "altura": 0.59,
- "largura": 0.062,
- "profundidade": 0.086,
+ "triangulos": 976,
+ "altura": 0.608,
+ "largura": 0.077,
+ "profundidade": 0.089,
  "pivos": [
   "arma_caneta"
  ]

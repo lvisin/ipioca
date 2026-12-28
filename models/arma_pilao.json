@@ -1,9 +1,9 @@
 {
  "nome": "arma_pilao",
- "triangulos": 88,
- "altura": 1.46,
- "largura": 0.331,
- "profundidade": 0.323,
+ "triangulos": 1938,
+ "altura": 1.492,
+ "largura": 0.337,
+ "profundidade": 0.34,
  "pivos": [
   "arma_pilao"
  ]
