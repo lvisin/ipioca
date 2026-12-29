@@ -1,13 +1,14 @@
 {
  "nome": "morador_lavadeira",
- "triangulos": 1016,
- "altura": 1.882,
- "largura": 0.61,
- "profundidade": 0.61,
+ "triangulos": 12850,
+ "altura": 1.827,
+ "largura": 0.656,
+ "profundidade": 0.585,
  "pivos": [
   "morador_lavadeira",
   "quadril",
   "tronco",
+  "faixa",
   "cabeca",
   "ombro_e",
   "antebraco_e",

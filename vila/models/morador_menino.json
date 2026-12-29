@@ -1,13 +1,14 @@
 {
  "nome": "morador_menino",
- "triangulos": 1160,
- "altura": 1.319,
- "largura": 0.471,
- "profundidade": 0.296,
+ "triangulos": 10562,
+ "altura": 1.302,
+ "largura": 0.455,
+ "profundidade": 0.347,
  "pivos": [
   "morador_menino",
   "quadril",
   "tronco",
+  "faixa",
   "cabeca",
   "ombro_e",
   "antebraco_e",

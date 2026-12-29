@@ -1,13 +1,14 @@
 {
  "nome": "estanislau",
- "triangulos": 1772,
- "altura": 1.779,
- "largura": 0.803,
- "profundidade": 0.763,
+ "triangulos": 17076,
+ "altura": 1.904,
+ "largura": 0.796,
+ "profundidade": 0.87,
  "pivos": [
   "estanislau",
   "quadril",
   "tronco",
+  "faixa",
   "cabeca",
   "ombro_e",
   "antebraco_e",

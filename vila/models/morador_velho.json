@@ -1,13 +1,14 @@
 {
  "nome": "morador_velho",
- "triangulos": 1028,
- "altura": 1.739,
- "largura": 0.66,
- "profundidade": 0.331,
+ "triangulos": 11076,
+ "altura": 1.738,
+ "largura": 0.617,
+ "profundidade": 0.472,
  "pivos": [
   "morador_velho",
   "quadril",
   "tronco",
+  "faixa",
   "cabeca",
   "ombro_e",
   "antebraco_e",

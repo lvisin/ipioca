@@ -1,13 +1,14 @@
 {
  "nome": "morador_pescador",
- "triangulos": 1044,
- "altura": 1.992,
- "largura": 0.627,
- "profundidade": 0.446,
+ "triangulos": 11440,
+ "altura": 1.95,
+ "largura": 0.692,
+ "profundidade": 0.652,
  "pivos": [
   "morador_pescador",
   "quadril",
   "tronco",
+  "faixa",
   "cabeca",
   "ombro_e",
   "antebraco_e",
