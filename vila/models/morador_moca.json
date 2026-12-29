@@ -1,0 +1,23 @@
+{
+ "nome": "morador_moca",
+ "triangulos": 988,
+ "altura": 1.943,
+ "largura": 0.554,
+ "profundidade": 0.54,
+ "pivos": [
+  "morador_moca",
+  "quadril",
+  "tronco",
+  "cabeca",
+  "ombro_e",
+  "antebraco_e",
+  "mao_e",
+  "coxa_e",
+  "canela_e",
+  "ombro_d",
+  "antebraco_d",
+  "mao_d",
+  "coxa_d",
+  "canela_d"
+ ]
+}

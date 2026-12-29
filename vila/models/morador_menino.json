@@ -1,0 +1,23 @@
+{
+ "nome": "morador_menino",
+ "triangulos": 1160,
+ "altura": 1.319,
+ "largura": 0.471,
+ "profundidade": 0.296,
+ "pivos": [
+  "morador_menino",
+  "quadril",
+  "tronco",
+  "cabeca",
+  "ombro_e",
+  "antebraco_e",
+  "mao_e",
+  "coxa_e",
+  "canela_e",
+  "ombro_d",
+  "antebraco_d",
+  "mao_d",
+  "coxa_d",
+  "canela_d"
+ ]
+}
