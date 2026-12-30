@@ -1,13 +1,14 @@
 {
  "nome": "ze_feira",
- "triangulos": 1216,
- "altura": 1.992,
- "largura": 0.561,
- "profundidade": 0.675,
+ "triangulos": 14374,
+ "altura": 1.954,
+ "largura": 0.606,
+ "profundidade": 0.689,
  "pivos": [
   "ze_feira",
   "quadril",
   "tronco",
+  "faixa",
   "cabeca",
   "ombro_e",
   "antebraco_e",
