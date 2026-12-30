@@ -1,0 +1,17 @@
+{
+ "nome": "ratazana",
+ "triangulos": 938,
+ "altura": 1.257,
+ "largura": 0.773,
+ "profundidade": 3.735,
+ "pivos": [
+  "ratazana",
+  "corpo",
+  "cabeca",
+  "pata_fe",
+  "pata_fd",
+  "pata_te",
+  "pata_td",
+  "rabo"
+ ]
+}
